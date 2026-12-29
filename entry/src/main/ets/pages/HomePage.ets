@@ -229,9 +229,6 @@ export struct HomePage {
               }
               .onAppear(() => {
                 console.info(`Product ${product.id} appeared`);
-              })
-              .onDisAppear(() => {
-                console.info(`Product ${product.id} disappeared`);
               });
             },
             (product: Product) => product.id.toString(),
